@@ -3,11 +3,17 @@
 # dependencies
 node_modules/
 
+.env
 # Expo
 .expo/
 dist/
 web-build/
 expo-env.d.ts
+
+# Build
+android/
+ios/
+eas.json
 
 # Native
 .kotlin/
@@ -32,6 +38,10 @@ yarn-error.*
 
 # local env files
 .env*.local
+
+# Firebase
+# google-services.json
+
 
 # typescript
 *.tsbuildinfo

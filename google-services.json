@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "614228948491",
+    "project_id": "sharedcalendar-ec9d5",
+    "storage_bucket": "sharedcalendar-ec9d5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:614228948491:android:632585dc62e963b0d9790e",
+        "android_client_info": {
+          "package_name": "com.yoannsab.ActivityCalendar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAI8vZi3Tqwy62Td_S462bH10gDwOQS2Vs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
